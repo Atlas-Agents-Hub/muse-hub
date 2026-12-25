@@ -2,6 +2,8 @@
 
 <img src="hub/site/muse-mark.png" width="88" height="88" alt="Muse Hub logo">
 
+[Leer en español](docs/README.es.md)
+
 Muse Hub is an open-source toolkit for Meta's Muse AI. Set up a specialist, search the library, or build on a full-stack Space.
 
 Choose from **15 independent assistants**, each with Main and **three subchats**. Add **5,200+ skills**, **nearly 400 workflows**, **50+ tool guides**, **550+ task starters**, and **273 connectors**.
